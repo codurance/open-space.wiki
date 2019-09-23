@@ -1,5 +1,3 @@
-# Definition of Done
-
 ### User Story
 * Builds with no errors
 * Unit tests pass
