@@ -1,4 +1,4 @@
-# CircleCI Monorepo Setup (Gotchas)
+The monorepo setup has been deprecated as part of PR #36 (Devops/setup frontend circleci).
 
 The following [blogpost](https://medium.com/labs42/monorepo-with-circleci-conditional-workflows-69e65d3f1bd0) and [repo](https://github.com/labs42io/circleci-monorepo) were used as a reference to perform the Monorepo setup.
 
